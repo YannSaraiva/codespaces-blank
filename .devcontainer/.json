@@ -1,0 +1,21 @@
+{
+  "name": "WebDev Container",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-18",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.live-server",
+        "formulahendry.auto-close-tag",
+        "ritwickdey.liveserver",
+        "formulahendry.auto-complete-tag",
+        "formulahendry.auto-rename-tag"
+      ]
+    }
+  },
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.autoSave": "afterDelay"
+  },
+  "forwardPorts": [5500],
+  "postCreateCommand": "echo Ambiente Web Dev pronto!"
+}
